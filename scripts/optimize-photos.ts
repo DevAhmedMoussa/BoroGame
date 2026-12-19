@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import heicConvert from 'heic-convert';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SRC_DIR = path.join(ROOT, 'photos');
@@ -20,7 +21,8 @@ const OUT_DIR = path.join(ROOT, 'public', 'photos-optimized');
 const MANIFEST = path.join(ROOT, 'src', 'content', 'photos.generated.json');
 const PLACES = path.join(ROOT, 'src', 'content', 'places.json');
 
-const IMAGE_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.tif', '.tiff', '.avif']);
+const HEIC_EXT = new Set(['.heic', '.heif']);
+const IMAGE_EXT = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.tif', '.tiff', '.avif', ...HEIC_EXT]);
 const VIDEO_EXT = new Set(['.mp4', '.webm']);
 const FULL_MAX = 1600;
 const THUMB = 96;
@@ -78,6 +80,12 @@ const keep = new Set<string>(); // output files still in use
 const isFresh = (out: string, src: string) => fs.existsSync(out) && fs.statSync(out).mtimeMs >= fs.statSync(src).mtimeMs;
 const rel = (abs: string) => path.relative(path.join(ROOT, 'public'), abs).split(path.sep).join('/');
 
+/** iPhone HEIC photos: sharp's prebuilt binary can't decode HEVC, so convert to an in-memory JPEG first. */
+async function heicJpeg(file: string): Promise<Buffer> {
+  const out = await heicConvert({ buffer: fs.readFileSync(file), format: 'JPEG', quality: 0.92 });
+  return Buffer.from(out);
+}
+
 let converted = 0;
 for (const place of data.places) {
   const dir = path.join(SRC_DIR, place.id);
@@ -112,7 +120,7 @@ for (const place of data.places) {
       continue;
     }
     if (!IMAGE_EXT.has(ext)) {
-      warnings.push(`${place.name}: "${entry.file}" isn't a supported photo type (use .jpg, .png or .webp; iPhone .heic photos can be exported as JPG), so it's skipped.`);
+      warnings.push(`${place.name}: "${entry.file}" isn't a supported photo type (use .jpg, .png, .webp or .heic), so it's skipped.`);
       continue;
     }
     const full = path.join(OUT_DIR, place.id, `${base}.webp`);
@@ -123,8 +131,9 @@ for (const place of data.places) {
     try {
       if (!isFresh(full, src) || !isFresh(thumb, src)) {
         // .rotate() applies EXIF orientation; sharp drops all metadata (GPS included) unless asked to keep it.
-        await sharp(src).rotate().resize({ width: FULL_MAX, height: FULL_MAX, fit: 'inside', withoutEnlargement: true }).webp({ quality: 80 }).toFile(full);
-        await sharp(src).rotate().resize(THUMB, THUMB, { fit: 'cover', position: 'attention' }).webp({ quality: 72 }).toFile(thumb);
+        const input = HEIC_EXT.has(ext) ? await heicJpeg(src) : src;
+        await sharp(input).rotate().resize({ width: FULL_MAX, height: FULL_MAX, fit: 'inside', withoutEnlargement: true }).webp({ quality: 80 }).toFile(full);
+        await sharp(input).rotate().resize(THUMB, THUMB, { fit: 'cover', position: 'attention' }).webp({ quality: 72 }).toFile(thumb);
         converted++;
       }
       const meta = await sharp(full).metadata();

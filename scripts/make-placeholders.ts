@@ -37,7 +37,7 @@ let made = 0;
 for (const [i, place] of data.places.entries()) {
   const dir = path.join(ROOT, 'photos', place.id);
   fs.mkdirSync(dir, { recursive: true });
-  for (const [k, photo] of (place.photos ?? []).entries()) {
+  for (const [k, photo] of ((place as { photos?: { file: string }[] }).photos ?? []).entries()) {
     if (!photo.file.startsWith('placeholder-')) continue;
     const out = path.join(dir, photo.file);
     if (fs.existsSync(out)) continue;
