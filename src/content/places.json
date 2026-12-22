@@ -33,7 +33,6 @@
     {
       "id": "korba",
       "name": "Korba",
-      "area": "Heliopolis",
       "position": {
         "x": 0.7,
         "y": 0.38
@@ -45,52 +44,44 @@
     {
       "id": "zayed",
       "name": "Zayed",
-      "area": "Sheikh Zayed City",
       "position": {
         "x": 0.08,
         "y": 0.48
       },
       "emblem": "zayed",
-      "date": "",
       "cover": "",
-      "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
+      "memory": "3ala ad ma ehna msh benrooh Zayed keteer 3ala ad ma ana baheb khorogatna henak awi awi, kolohom kano special aktar men ba3d. Feeh yom 3eed milad seif lema rohna norma wel akl kan helw awi, we lema rohna el shoot beta3 Joviality we you were **SHINING** that day and I remember ad eh ana kont mabsoot beeky we fakhoor beeky yomeeha, begad kan ehsas helw awi we kan shoot fashee5 we rohna ba3daha darabna ahla akl Mexican fe masr bgd, the food was amazing 10/10 + a chef's kiss bgd kan ahla haga ana kaltaha men keteeeer wala ghalta bgd \n khalas habatal glazing le con todo we hakamel...el mohem yomeeha kan men ahla khorogatna 3amatan I remember how grateful I felt we kont mertah awi we kont metdafi awi awi awi, we faker bardo enena rohna yomeeha saydaleya we enti konti gebti nail polish we lema kont gayeblek perfume 3ashan el seif kan dakhel 3alena (ba3eedan enaha kanet flop :/). Feeh yom 3eed miladek we da kan definitely aktar yom special feehom 3ashan da aktar yom ba3raf a pamper you feeh we awareeky how much you mean to me mengheir ay barriers, the food was amazing and the view as well, I **LOVED** the bouquet, bgd 3omry mahabeit bouquet ward awi keda, we kona rohna ba3daha arkan we dakhalna darabna desserts men dip n dip (kanet fashee5a) we **GEBNA DUCKIES LE BA3D HEHEHE** it was such a sweet moment we bardo yomeeha konti a3adti tel3abi ma3 kelab keda fel mahal it was such a cute scene. It was such an eventful day we probably da kan ahla yom fel sana belnesbali, and one of the best highlights of our friendship for sure, and of any friendship not just ours. I genuinely love giving you princess treatment cause that is what you deserve, enti testahli kol haga helwa ya kuku, we testahli enek tethabi bel taree2a eli enti bet7ebeeha, we testahli kol el 7eneya wel teeba eli fel Donya de kolaha, cause you're the best at offering this, we testahli enek tekooni mabsoota dayman we en mafeesh had yeday2ek aw yeegi 3aleki abadan, and I hope that one day life is kind enough to give u all of this without any exceptions and for the longest time possible, I love you so much ❤️"
     },
     {
       "id": "zamalek",
       "name": "Zamalek",
-      "area": "Island in the Nile",
       "position": {
         "x": 0.46,
         "y": 0.5
       },
       "emblem": "zamalek",
-      "date": "Since 2023",
       "cover": "",
-      "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
+      "memory": "s."
     },
     {
       "id": "nasr-city",
       "name": "Nasr City",
-      "area": "East Cairo",
       "position": {
         "x": 0.74,
         "y": 0.55
       },
       "emblem": "nasr-city",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
     {
       "id": "pyramids",
       "name": "The Pyramids",
-      "area": "Giza",
       "position": {
         "x": 0.2,
         "y": 0.68
       },
       "emblem": "pyramids",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
@@ -103,46 +94,39 @@
         "y": 0.78
       },
       "emblem": "tagamo3",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
     {
       "id": "maadi",
       "name": "Maadi",
-      "area": "South Cairo, east bank",
       "position": {
         "x": 0.54,
         "y": 0.86
       },
       "emblem": "maadi",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
     {
       "id": "brs",
       "name": "BRS",
-      "area": "Between Maadi and Tagamo3",
       "position": {
         "x": 0.72,
         "y": 0.88
       },
       "emblem": "brs",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
     {
       "id": "sushi",
       "name": "Our Sushi Collection",
-      "area": "Mohandessin",
       "position": {
         "x": 0.27,
         "y": 0.53
       },
       "emblem": "sushi",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
@@ -155,7 +139,6 @@
         "y": 0.67
       },
       "emblem": "flowers",
-      "date": "",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     }
