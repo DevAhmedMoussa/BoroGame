@@ -10,15 +10,14 @@
     {
       "id": "sahel",
       "name": "Sahel",
-      "area": "North Coast (outside Cairo)",
+      "area": "North Coast",
       "position": {
         "x": 0.22,
         "y": 0.06
       },
       "emblem": "sahel",
-      "date": "Every Summer",
       "cover": "",
-      "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
+      "memory": "Although we didn't go to sahel together gheir mara wahda, bas el mara de kanet men el safareyat el helwa awi belnesbali. \n a3taked eli khalaha special awi keda heya fekret eno we're doing something not only new, but adventurous together, dayman beykoon 3andena limits keda man2darsh nekhrog 3anha zay en feeh curfew we zay eno msh dayman el mawdoo3 beykoon sahl enena nerooh amaken 3ayzeen nero7ha zay Zayed sa3at we alex fa fekret enena we were trying to mimic ehsas enena mesafreen ma3 ba3d da is what made it very special...we felt like we're free we enena msh met2ayedeen be time aw location barrier. I remember sa3etha enek konti sayma, we enena kona benhawel neshoof makan nahyet diplo keda feeh akl, bas el akl makansh helw, we lema benrooh amaken tanya kanet el options either msh monasba aw ghalya, fa rohna 3ala Northed, we darabna a very iconic meal men crispy hen yomeeha, it was perfect I don't remember el ta3m, bas I remember eni kont satisfied awi we el akl kan 3agabna we kona shab3aneen, we ba3daha you got this really nice ice cream eli bel boba men pao. We yomeeha rohna a3adna m3aki fe lavista lehad el sa3a 4 lema enti w seif shofto el enfegar eli kan fel hamam...we ba3daha tany yom et2abelna lema shofna farouha we a3adna m3 shabab koftes keteer keda fe brgr we el mawdoo3 kan msh beid khales ya3ni. I still want to relive (and hopefully repeat) this experience with you again men kotr ma heya kanet lazeeza we helwa fe3lan we nefsi dayman ne3rf negarab hagat gedeeda sawa zay ma kona 3amalna yomeeha."
     },
     {
       "id": "kuku-home",
@@ -29,7 +28,6 @@
         "y": 0.34
       },
       "emblem": "kuku-home",
-      "date": "Home base",
       "cover": "",
       "memory": "Memory coming soon.\n\nReplace this text with the story of this place. Blank lines make new paragraphs, **bold** and *italic* work too."
     },
@@ -42,9 +40,8 @@
         "y": 0.38
       },
       "emblem": "korba",
-      "date": "",
       "cover": "",
-      "memory": "When it comes to our friendship el korba is definitely a place that saw the evolution of us, men awel sana ne3raf ba3d feeha till now, lesa benrooh we el korba betshofna be our different versions and moods. Mara mabsoteen awi we mara metday2een we mara metkhan2een we msh tay2een ba3d we mara khargeen ma3 nas tanya and also a shoutout to hawary cairo for hosting a lot of our good memories fel korba as well! I remember trying a lot of things fel korba ma3aky, kalna koshary hend kaza mara, we kalna el shawarma aw el mesakhan da eli kan m3ah debs el roman, we rohna bouchée sawa, we kalna bardo el kunafa eli ana bamoot feeha de, we rohna gebna batates men arabiata, we grabana kfc we starbucks obviously, rohna gebna hot chocolate men the chocolate factory we rohna 929 as well, we dakhalna sawa el maktaba eli henak de kaza mara da gheir el million mara eli gebna feehom mojitos men hawary cairo tab3an we gheir bardo el marat eli kona bekhosh netfarag feehom 3ala watches sawa hehe. El korba has always been a comfort place belnesbali bas msh 3ashan ana bahebo awi keda, bas 3ashan ana et3awedt 3ala eni arooho m3aky we baheb arooho m3aky, ya3ni ana benesba kebeera law khareg ma3 ay had tany 3omry ma harooh el korba khales. I definitely feel like its one of OUR places not just any place keda we khalas."
+      "memory": "When it comes to our friendship el korba is definitely a place that saw the evolution of us, men awel sana ne3raf ba3d feeha till now, lesa benrooh we el korba betshofna be our different versions and moods. Mara mabsoteen awi we mara metday2een we mara metkhan2een we msh tay2een ba3d we mara khargeen ma3 nas tanya and also a shoutout to hawary cairo for hosting a lot of our good memories fel korba as well! I remember trying a lot of things fel korba ma3aky, kalna koshary hend kaza mara, we kalna el shawarma aw el mesakhan da eli kan m3ah debs el roman, we rohna bouchée sawa, we kalna bardo el kunafa eli ana bamoot feeha de, we rohna gebna batates men arabiata, we grabana kfc we starbucks obviously, rohna gebna hot chocolate men the chocolate factory we rohna 929 as well, we dakhalna sawa el maktaba eli henak de kaza mara da gheir el million mara eli gebna feehom mojitos men hawary cairo tab3an we gheir bardo el marat eli kona bekhosh netfarag feehom 3ala watches sawa hehe. El korba has always been a comfort place belnesbali bas msh 3ashan ana bahebo awi keda, bas 3ashan ana et3awedt 3ala eni arooho m3aky we baheb arooho m3aky, ya3ni ana benesba kebeera law khareg ma3 ay had tany 3omry ma harooh el korba khales. I definitely feel like its one of **OUR** places not just any place keda we khalas."
     },
     {
       "id": "zayed",
